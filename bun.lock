@@ -5,7 +5,7 @@
     "": {
       "name": "npm-peek",
       "dependencies": {
-        "@inquirer/prompts": "10.0.2",
+        "@inquirer/prompts": "10.0.3",
         "@rnx-kit/tools-workspaces": "0.2.6",
         "@stricli/core": "1.3.0",
         "diff2html": "3.8.24",
@@ -158,7 +158,7 @@
 
     "@inquirer/password": ["@inquirer/password@7.0.3", "", { "dependencies": { "@inquirer/ansi": "^3.0.1", "@inquirer/core": "^14.1.0", "@inquirer/type": "5.1.1" }, "peerDependencies": { "@types/node": ">=18" }, "optionalPeers": ["@types/node"] }, "sha512-x2DLhQP1MY1LGfOuhkRMVzL3WKlWRk/a1ilW5l0235DliL67rs7LvFgkOtY4AAXBJvLEb60C9cebFMDLTNbFfA=="],
 
-    "@inquirer/prompts": ["@inquirer/prompts@10.0.2", "", { "dependencies": { "@inquirer/checkbox": "^7.0.2", "@inquirer/confirm": "^8.0.2", "@inquirer/editor": "^7.0.2", "@inquirer/expand": "^7.0.2", "@inquirer/input": "^7.0.2", "@inquirer/number": "^6.0.2", "@inquirer/password": "^7.0.2", "@inquirer/rawlist": "^7.0.2", "@inquirer/search": "^6.0.2", "@inquirer/select": "^7.0.2" }, "peerDependencies": { "@types/node": ">=18" }, "optionalPeers": ["@types/node"] }, "sha512-8wtRdhlgX6mZ15LZIhwMoQ3HT38guqIRjQ+5Y+FIbWppBOXMPpJuIYODZV9fLE+YnnxTkHTsac8emMsI4p/ArQ=="],
+    "@inquirer/prompts": ["@inquirer/prompts@10.0.3", "", { "dependencies": { "@inquirer/checkbox": "^7.1.0", "@inquirer/confirm": "^8.0.3", "@inquirer/editor": "^7.0.3", "@inquirer/expand": "^7.0.3", "@inquirer/input": "^7.0.3", "@inquirer/number": "^6.0.3", "@inquirer/password": "^7.0.3", "@inquirer/rawlist": "^7.0.3", "@inquirer/search": "^6.1.0", "@inquirer/select": "^7.1.0" }, "peerDependencies": { "@types/node": ">=18" }, "optionalPeers": ["@types/node"] }, "sha512-B8zhbKoVUz4wktuzBvdppZg1KvODwznH2alrrx1fkQYmyoCPpueh/zcbMQRclsNCBMoPEQX3c4H4y1rOwzYWIw=="],
 
     "@inquirer/rawlist": ["@inquirer/rawlist@7.0.3", "", { "dependencies": { "@inquirer/core": "^14.1.0", "@inquirer/type": "5.1.1" }, "peerDependencies": { "@types/node": ">=18" }, "optionalPeers": ["@types/node"] }, "sha512-5SED7JPzZFNVC8S7APQSF0mLqN2CLGZU7P7XJ5vZqZ0OCXhUJAonHpFBs/JmwqwyI/NVXnixQTPSiQ8ZluHmRQ=="],
 
